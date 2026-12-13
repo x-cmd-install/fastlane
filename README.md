@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,641 · **Forks**: 6,074 · **Open issues**: 13,428 · **Contributors**: 1,426
+- **Stars**: 42,646 · **Forks**: 6,073 · **Open issues**: 13,428 · **Contributors**: 1,426
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 186 | 47 | 47 | 13 | 344 |
-| last60d | 2026-10-13 | 4 | 300 | 50 | 59 | 19 | 470 |
-| 90d | 2026-09-13 | 7 | 462 | 50 | 81 | 27 | 605 |
-| last180d | 2026-06-15 | 10 | 548 | 50 | 110 | 28 | 719 |
-| 360d | 2025-12-17 | 22 | 672 | 50 | 170 | 42 | 878 |
-| last720d | 2024-12-22 | 28 | 761 | 56 | 280 | 104 | 840 |
+| 30d | 2026-11-13 | 2 | 183 | 47 | 47 | 13 | 307 |
+| last60d | 2026-10-14 | 4 | 298 | 50 | 58 | 19 | 460 |
+| 90d | 2026-09-14 | 7 | 456 | 50 | 80 | 26 | 573 |
+| last180d | 2026-06-16 | 10 | 546 | 50 | 110 | 28 | 714 |
+| 360d | 2025-12-18 | 22 | 671 | 50 | 169 | 42 | 877 |
+| last720d | 2024-12-23 | 28 | 761 | 56 | 279 | 104 | 840 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for fastlane lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:55:47Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:17:01Z._
