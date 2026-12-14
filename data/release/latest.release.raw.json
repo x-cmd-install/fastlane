@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1282560,
       "digest": "sha256:33a17d4eb216a40f6b4ec85986e62e5bce5074b85ec51998b1085e1a8701c0a7",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-11T15:18:05Z",
       "updated_at": "2026-12-11T15:18:06Z",
       "browser_download_url": "https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10843,
       "digest": "sha256:48491d63a71de011ca349d8b6a7b1a4db6e43e9487f526ddece2f82dfdd4c8c9",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-11T15:18:13Z",
       "updated_at": "2026-12-11T15:18:14Z",
       "browser_download_url": "https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem.sigstore.json"
