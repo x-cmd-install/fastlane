@@ -2,8 +2,8 @@
   srcname: fastlane
   binname: fastlane
   visiblename: fastlane
-  version: 2.242.0
-  origversion: 2.242.0-1
+  version: 2.243.0
+  origversion: 2.243.0-1
   status: newest
   summary: The easiest way to automate beta deployments and releases for your iOS and Android apps
   maintainers:
@@ -14,7 +14,7 @@
 - repo: homebrew
   srcname: fastlane
   visiblename: fastlane
-  version: 2.242.0
+  version: 2.243.0
   origversion: null
   status: newest
   summary: Easiest way to build and release mobile apps
@@ -89,10 +89,22 @@
     - shahrukh330@gmail.com
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: fastlane
   visiblename: fastlane
   version: 2.240.1
+  origversion: null
+  status: outdated
+  summary: Tool to automate building and releasing iOS and Android apps
+  maintainers:
+    - nixpkgs@nicknovitski.com
+    - shahrukh330@gmail.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: fastlane
+  visiblename: fastlane
+  version: 2.242.0
   origversion: null
   status: outdated
   summary: Tool to automate building and releasing iOS and Android apps
