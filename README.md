@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,657 · **Forks**: 6,075 · **Open issues**: 13,429 · **Contributors**: 1,426
+- **Stars**: 42,659 · **Forks**: 6,075 · **Open issues**: 13,426 · **Contributors**: 1,426
 
 ## Totals (cumulative)
 
-- **Releases**: 576 · **Merged PRs**: 7048 · **Open PRs**: 65 · **Closed issues**: 12942 · **Open issues**: 487 · **Commits**: 17479
+- **Releases**: 576 · **Merged PRs**: 7048 · **Open PRs**: 65 · **Closed issues**: 12939 · **Open issues**: 487 · **Commits**: 17479
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 176 | 47 | 44 | 14 | 310 |
-| last60d | 2026-10-16 | 3 | 293 | 50 | 58 | 20 | 463 |
-| 90d | 2026-09-16 | 5 | 452 | 50 | 76 | 26 | 576 |
-| last180d | 2026-06-18 | 10 | 547 | 50 | 109 | 29 | 717 |
-| 360d | 2025-12-20 | 21 | 672 | 50 | 168 | 43 | 880 |
-| last720d | 2024-12-25 | 28 | 764 | 55 | 279 | 105 | 843 |
+| 30d | 2026-11-16 | 2 | 169 | 47 | 42 | 14 | 310 |
+| last60d | 2026-10-17 | 3 | 293 | 50 | 58 | 20 | 463 |
+| 90d | 2026-09-17 | 5 | 443 | 50 | 74 | 26 | 576 |
+| last180d | 2026-06-19 | 10 | 547 | 50 | 107 | 29 | 717 |
+| 360d | 2025-12-21 | 21 | 672 | 50 | 168 | 43 | 880 |
+| last720d | 2024-12-26 | 28 | 765 | 55 | 278 | 105 | 843 |
 
 ## Release assets
 
@@ -71,15 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [fastlane-2.243.0.gem](https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem) | 1.2 MiB | `other` |
 | [fastlane-2.243.0.gem.sigstore.json](https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem.sigstore.json) | 10.6 KiB | `other` |
-
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/fastlane). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.243.0` | ✅ latest |
-| Nix unstable | `2.242.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +81,4 @@ Install metadata for fastlane lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:46:53Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:49:51Z._
