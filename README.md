@@ -14,12 +14,12 @@ x install fastlane
 
 ## Code insight
 
-Total: **637,601** lines of code across **1871** files in the top 5 languages.
+Total: **637,730** lines of code across **1871** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 466,880 | 0 | 134 | 334 |
-| Ruby | 149,776 | 12,065 | 28,577 | 1406 |
+| Ruby | 149,905 | 12,070 | 28,609 | 1406 |
 | Swift | 14,319 | 5,693 | 1,810 | 77 |
 | RubyHtml | 2,046 | 12 | 303 | 32 |
 | Java | 978 | 258 | 251 | 22 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.243.0` (2026-12-11)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-18
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 42,663 · **Forks**: 6,078 · **Open issues**: 13,427 · **Contributors**: 1,426
+- **Stars**: 42,668 · **Forks**: 6,078 · **Open issues**: 13,427 · **Contributors**: 1,427
 
 ## Totals (cumulative)
 
-- **Releases**: 576 · **Merged PRs**: 7048 · **Open PRs**: 68 · **Closed issues**: 12939 · **Open issues**: 488 · **Commits**: 17479
+- **Releases**: 576 · **Merged PRs**: 7050 · **Open PRs**: 67 · **Closed issues**: 12940 · **Open issues**: 487 · **Commits**: 17481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 168 | 50 | 41 | 15 | 310 |
-| last60d | 2026-10-19 | 3 | 290 | 52 | 55 | 20 | 463 |
-| 90d | 2026-09-19 | 5 | 439 | 53 | 74 | 27 | 576 |
-| last180d | 2026-06-21 | 10 | 544 | 53 | 107 | 30 | 717 |
-| 360d | 2025-12-23 | 21 | 670 | 53 | 168 | 44 | 880 |
-| last720d | 2024-12-28 | 28 | 765 | 58 | 277 | 106 | 843 |
+| 30d | 2026-11-19 | 1 | 168 | 49 | 42 | 14 | 313 |
+| last60d | 2026-10-20 | 3 | 291 | 51 | 55 | 19 | 466 |
+| 90d | 2026-09-20 | 5 | 438 | 52 | 75 | 26 | 579 |
+| last180d | 2026-06-22 | 10 | 544 | 52 | 108 | 29 | 720 |
+| 360d | 2025-12-24 | 21 | 672 | 52 | 169 | 43 | 883 |
+| last720d | 2024-12-29 | 28 | 767 | 57 | 278 | 105 | 845 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for fastlane lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:03:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:43:37Z._
