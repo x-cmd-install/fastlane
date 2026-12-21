@@ -14,14 +14,14 @@ x install fastlane
 
 ## 代码洞察
 
-合计: **637,730** 行代码（覆盖前 5 种语言、共 **1871** 个文件）。
+合计: **637,836** 行代码（覆盖前 5 种语言、共 **1871** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 466,880 | 0 | 134 | 334 |
-| Ruby | 149,905 | 12,070 | 28,609 | 1406 |
+| Ruby | 150,010 | 12,075 | 28,625 | 1406 |
 | Swift | 14,319 | 5,693 | 1,810 | 77 |
-| RubyHtml | 2,046 | 12 | 303 | 32 |
+| RubyHtml | 2,047 | 12 | 303 | 32 |
 | Java | 978 | 258 | 251 | 22 |
 
 ## OpenSSF Scorecard 评分
@@ -32,7 +32,7 @@ x install fastlane
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install fastlane
 ## 发布
 
 - **最新版本**: `2.243.0` (2026-12-11)
-- **最近提交**: 2026-12-18
+- **最近提交**: 2026-12-20
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 42,674 · **Fork**: 6,078 · **开放 issue**: 13,427 · **贡献者**: 1,427
+- **Star**: 42,682 · **Fork**: 6,078 · **开放 issue**: 13,428 · **贡献者**: 1,429
 
 ## 累计统计
 
-- **发布数**: 576 · **已合并 PR**: 7050 · **开放 PR**: 72 · **已关闭 issue**: 12940 · **开放 issue**: 487 · **提交数**: 17481
+- **发布数**: 576 · **已合并 PR**: 7055 · **开放 PR**: 71 · **已关闭 issue**: 12941 · **开放 issue**: 487 · **提交数**: 17486
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 164 | 54 | 41 | 14 | 284 |
-| last60d | 2026-10-21 | 3 | 290 | 56 | 55 | 19 | 443 |
-| 90d | 2026-09-21 | 5 | 438 | 57 | 74 | 26 | 571 |
-| last180d | 2026-06-23 | 10 | 544 | 57 | 107 | 29 | 705 |
-| 360d | 2025-12-25 | 21 | 671 | 57 | 169 | 43 | 872 |
-| last720d | 2024-12-30 | 28 | 767 | 62 | 278 | 104 | 845 |
+| 30d | 2026-11-21 | 1 | 168 | 53 | 40 | 15 | 290 |
+| last60d | 2026-10-22 | 3 | 292 | 55 | 54 | 20 | 449 |
+| 90d | 2026-09-22 | 5 | 443 | 56 | 74 | 27 | 577 |
+| last180d | 2026-06-24 | 10 | 548 | 56 | 107 | 30 | 711 |
+| 360d | 2025-12-26 | 21 | 675 | 56 | 169 | 44 | 878 |
+| last720d | 2024-12-31 | 28 | 772 | 61 | 278 | 105 | 850 |
 
 ## Release 资产
 
@@ -71,6 +71,15 @@ x install fastlane
 |------|-----:|----------|
 | [fastlane-2.243.0.gem](https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem) | 1.2 MiB | `other` |
 | [fastlane-2.243.0.gem.sigstore.json](https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem.sigstore.json) | 10.6 KiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/fastlane) 上共有 **10** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.243.0` | ✅ latest |
+| Nix unstable | `2.242.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +90,4 @@ fastlane 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:33:12Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:08:51Z._

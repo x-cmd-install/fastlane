@@ -14,14 +14,14 @@ x install fastlane
 
 ## Code insight
 
-Total: **637,730** lines of code across **1871** files in the top 5 languages.
+Total: **637,836** lines of code across **1871** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 466,880 | 0 | 134 | 334 |
-| Ruby | 149,905 | 12,070 | 28,609 | 1406 |
+| Ruby | 150,010 | 12,075 | 28,625 | 1406 |
 | Swift | 14,319 | 5,693 | 1,810 | 77 |
-| RubyHtml | 2,046 | 12 | 303 | 32 |
+| RubyHtml | 2,047 | 12 | 303 | 32 |
 | Java | 978 | 258 | 251 | 22 |
 
 ## OpenSSF Scorecard
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.243.0` (2026-12-11)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-20
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 42,674 · **Forks**: 6,078 · **Open issues**: 13,427 · **Contributors**: 1,427
+- **Stars**: 42,682 · **Forks**: 6,078 · **Open issues**: 13,428 · **Contributors**: 1,429
 
 ## Totals (cumulative)
 
-- **Releases**: 576 · **Merged PRs**: 7050 · **Open PRs**: 72 · **Closed issues**: 12940 · **Open issues**: 487 · **Commits**: 17481
+- **Releases**: 576 · **Merged PRs**: 7055 · **Open PRs**: 71 · **Closed issues**: 12941 · **Open issues**: 487 · **Commits**: 17486
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 164 | 54 | 41 | 14 | 284 |
-| last60d | 2026-10-21 | 3 | 290 | 56 | 55 | 19 | 443 |
-| 90d | 2026-09-21 | 5 | 438 | 57 | 74 | 26 | 571 |
-| last180d | 2026-06-23 | 10 | 544 | 57 | 107 | 29 | 705 |
-| 360d | 2025-12-25 | 21 | 671 | 57 | 169 | 43 | 872 |
-| last720d | 2024-12-30 | 28 | 767 | 62 | 278 | 104 | 845 |
+| 30d | 2026-11-21 | 1 | 168 | 53 | 40 | 15 | 290 |
+| last60d | 2026-10-22 | 3 | 292 | 55 | 54 | 20 | 449 |
+| 90d | 2026-09-22 | 5 | 443 | 56 | 74 | 27 | 577 |
+| last180d | 2026-06-24 | 10 | 548 | 56 | 107 | 30 | 711 |
+| 360d | 2025-12-26 | 21 | 675 | 56 | 169 | 44 | 878 |
+| last720d | 2024-12-31 | 28 | 772 | 61 | 278 | 105 | 850 |
 
 ## Release assets
 
@@ -71,6 +71,15 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [fastlane-2.243.0.gem](https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem) | 1.2 MiB | `other` |
 | [fastlane-2.243.0.gem.sigstore.json](https://github.com/fastlane/fastlane/releases/download/2.243.0/fastlane-2.243.0.gem.sigstore.json) | 10.6 KiB | `other` |
+
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/fastlane). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.243.0` | ✅ latest |
+| Nix unstable | `2.242.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +90,4 @@ Install metadata for fastlane lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:33:11Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:08:50Z._
