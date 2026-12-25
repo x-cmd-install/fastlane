@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,697 · **Forks**: 6,085 · **Open issues**: 13,428 · **Contributors**: 1,429
+- **Stars**: 42,701 · **Forks**: 6,089 · **Open issues**: 13,428 · **Contributors**: 1,429
 
 ## Totals (cumulative)
 
-- **Releases**: 576 · **Merged PRs**: 7058 · **Open PRs**: 76 · **Closed issues**: 12942 · **Open issues**: 486 · **Commits**: 17489
+- **Releases**: 576 · **Merged PRs**: 7058 · **Open PRs**: 80 · **Closed issues**: 12942 · **Open issues**: 486 · **Commits**: 17489
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 169 | 58 | 40 | 14 | 295 |
-| last60d | 2026-10-25 | 3 | 293 | 60 | 54 | 19 | 454 |
-| 90d | 2026-09-25 | 5 | 444 | 61 | 74 | 27 | 582 |
-| last180d | 2026-06-27 | 10 | 549 | 61 | 107 | 30 | 716 |
-| 360d | 2025-12-29 | 21 | 677 | 61 | 169 | 44 | 883 |
-| last720d | 2025-01-03 | 28 | 774 | 66 | 276 | 105 | 853 |
+| 30d | 2026-11-25 | 1 | 169 | 62 | 40 | 14 | 295 |
+| last60d | 2026-10-26 | 3 | 280 | 64 | 54 | 18 | 454 |
+| 90d | 2026-09-26 | 5 | 441 | 65 | 74 | 27 | 582 |
+| last180d | 2026-06-28 | 10 | 548 | 65 | 107 | 30 | 716 |
+| 360d | 2025-12-30 | 21 | 675 | 65 | 169 | 44 | 883 |
+| last720d | 2025-01-04 | 28 | 773 | 70 | 276 | 105 | 853 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for fastlane lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:37:00Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:47:16Z._
