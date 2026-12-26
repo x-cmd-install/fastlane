@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.243.0` (2026-12-11)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-25
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 42,701 · **Forks**: 6,089 · **Open issues**: 13,428 · **Contributors**: 1,429
+- **Stars**: 42,706 · **Forks**: 6,089 · **Open issues**: 13,428 · **Contributors**: 1,429
 
 ## Totals (cumulative)
 
-- **Releases**: 576 · **Merged PRs**: 7058 · **Open PRs**: 80 · **Closed issues**: 12942 · **Open issues**: 486 · **Commits**: 17489
+- **Releases**: 576 · **Merged PRs**: 7059 · **Open PRs**: 79 · **Closed issues**: 12942 · **Open issues**: 486 · **Commits**: 17490
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 169 | 62 | 40 | 14 | 295 |
-| last60d | 2026-10-26 | 3 | 280 | 64 | 54 | 18 | 454 |
-| 90d | 2026-09-26 | 5 | 441 | 65 | 74 | 27 | 582 |
-| last180d | 2026-06-28 | 10 | 548 | 65 | 107 | 30 | 716 |
-| 360d | 2025-12-30 | 21 | 675 | 65 | 169 | 44 | 883 |
-| last720d | 2025-01-04 | 28 | 773 | 70 | 276 | 105 | 853 |
+| 30d | 2026-11-26 | 1 | 165 | 61 | 40 | 12 | 296 |
+| last60d | 2026-10-27 | 2 | 273 | 63 | 53 | 18 | 455 |
+| 90d | 2026-09-27 | 5 | 442 | 64 | 74 | 27 | 583 |
+| last180d | 2026-06-29 | 10 | 548 | 64 | 107 | 30 | 717 |
+| 360d | 2025-12-31 | 21 | 676 | 64 | 169 | 44 | 884 |
+| last720d | 2025-01-05 | 28 | 774 | 69 | 276 | 105 | 854 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for fastlane lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:47:16Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:29:31Z._
