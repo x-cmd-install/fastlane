@@ -32,7 +32,7 @@ x install fastlane
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Signed-Releases** (3/10) — 2 out of the last 5 releases have a total of 2 signed artifacts.
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install fastlane
 
 ## 流行度
 
-- **Star**: 42,706 · **Fork**: 6,089 · **开放 issue**: 13,428 · **贡献者**: 1,429
+- **Star**: 42,722 · **Fork**: 6,096 · **开放 issue**: 13,429 · **贡献者**: 1,429
 
 ## 累计统计
 
-- **发布数**: 576 · **已合并 PR**: 7059 · **开放 PR**: 79 · **已关闭 issue**: 12942 · **开放 issue**: 486 · **提交数**: 17490
+- **发布数**: 576 · **已合并 PR**: 7059 · **开放 PR**: 87 · **已关闭 issue**: 12943 · **开放 issue**: 486 · **提交数**: 17490
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 165 | 61 | 40 | 12 | 296 |
-| last60d | 2026-10-27 | 2 | 273 | 63 | 53 | 18 | 455 |
-| 90d | 2026-09-27 | 5 | 442 | 64 | 74 | 27 | 583 |
-| last180d | 2026-06-29 | 10 | 548 | 64 | 107 | 30 | 717 |
-| 360d | 2025-12-31 | 21 | 676 | 64 | 169 | 44 | 884 |
-| last720d | 2025-01-05 | 28 | 774 | 69 | 276 | 105 | 854 |
+| 30d | 2026-11-28 | 1 | 139 | 67 | 35 | 9 | 152 |
+| last60d | 2026-10-29 | 2 | 269 | 71 | 53 | 16 | 406 |
+| 90d | 2026-09-29 | 5 | 424 | 72 | 71 | 25 | 545 |
+| last180d | 2026-07-01 | 10 | 547 | 72 | 106 | 30 | 711 |
+| 360d | 2026-01-02 | 21 | 676 | 72 | 170 | 43 | 877 |
+| last720d | 2025-01-07 | 28 | 774 | 77 | 276 | 105 | 854 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ fastlane 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:29:33Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:14:55Z._

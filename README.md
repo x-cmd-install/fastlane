@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Signed-Releases** (3/10) — 2 out of the last 5 releases have a total of 2 signed artifacts.
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,706 · **Forks**: 6,089 · **Open issues**: 13,428 · **Contributors**: 1,429
+- **Stars**: 42,722 · **Forks**: 6,096 · **Open issues**: 13,429 · **Contributors**: 1,429
 
 ## Totals (cumulative)
 
-- **Releases**: 576 · **Merged PRs**: 7059 · **Open PRs**: 79 · **Closed issues**: 12942 · **Open issues**: 486 · **Commits**: 17490
+- **Releases**: 576 · **Merged PRs**: 7059 · **Open PRs**: 87 · **Closed issues**: 12943 · **Open issues**: 486 · **Commits**: 17490
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 165 | 61 | 40 | 12 | 296 |
-| last60d | 2026-10-27 | 2 | 273 | 63 | 53 | 18 | 455 |
-| 90d | 2026-09-27 | 5 | 442 | 64 | 74 | 27 | 583 |
-| last180d | 2026-06-29 | 10 | 548 | 64 | 107 | 30 | 717 |
-| 360d | 2025-12-31 | 21 | 676 | 64 | 169 | 44 | 884 |
-| last720d | 2025-01-05 | 28 | 774 | 69 | 276 | 105 | 854 |
+| 30d | 2026-11-28 | 1 | 139 | 67 | 35 | 9 | 152 |
+| last60d | 2026-10-29 | 2 | 269 | 71 | 53 | 16 | 406 |
+| 90d | 2026-09-29 | 5 | 424 | 72 | 71 | 25 | 545 |
+| last180d | 2026-07-01 | 10 | 547 | 72 | 106 | 30 | 711 |
+| 360d | 2026-01-02 | 21 | 676 | 72 | 170 | 43 | 877 |
+| last720d | 2025-01-07 | 28 | 774 | 77 | 276 | 105 | 854 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for fastlane lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:29:31Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:14:54Z._
